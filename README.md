@@ -108,20 +108,7 @@ A commercial software solution for managing repair businesses.
 <td width="50%" valign="top">
 
 
-### 🔔 School Bell System
 
-**Windows Desktop Application**
-
-A school bell scheduling and automation application.
-
-- Automated Bell Scheduling
-- Windows Desktop Software
-- Simple User Interface
-
-**Focus:** Windows · Desktop Development
-
-</td>
-<td width="50%" valign="top">
 
 ### 💡 Future Projects
 
