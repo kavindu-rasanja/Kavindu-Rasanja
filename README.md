@@ -107,23 +107,6 @@ A commercial software solution for managing repair businesses.
 </td>
 <td width="50%" valign="top">
 
-### 🥐 Bakery POS
-
-**Desktop Point of Sale System**
-
-A desktop POS solution designed for bakery business operations.
-
-- Sales Management
-- Product Management
-- Business Operations
-- Desktop Application
-
-**Focus:** Electron · JavaScript
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 ### 🔔 School Bell System
 
